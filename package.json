@@ -1,0 +1,11 @@
+{
+  "name": "lawfirmcanada-root",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "cd lawfirmcanada2-main/lawfirmcanada2-main && npm run dev",
+    "build": "cd lawfirmcanada2-main/lawfirmcanada2-main && npm run build",
+    "start": "cd lawfirmcanada2-main/lawfirmcanada2-main && npm run start",
+    "install": "cd lawfirmcanada2-main/lawfirmcanada2-main && npm install"
+  }
+}
